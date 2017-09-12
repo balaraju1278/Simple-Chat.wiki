@@ -2,16 +2,11 @@
 # Simple-Chat
 A Simple multi user chat by using socket io.
 
-In this repo we’ll create a basic chat application.
-It requires Node.JS,Socket.IO,and having experience in HTML5 and JS..
+In this repo we’ll create a basic chat application.It requires Node.JS,Socket.IO,and having experience in HTML5 and JS..
+Sockets providing a bi-directional communication channel between a client and a server.means that the server can push messages to clients. Whenever you write a chat message, server will get it and push it to all other connected clients.
 
-
-
-Sockets providing a bi-directional communication channel between a client and a server
-.means that the server can push messages to clients. Whenever you write a chat message, server will get it and push it to all other connected clients.
-
-
-Let's create index.html file and it should be like this. +<!doctype html>
+Let's create index.html file and it should be like this.
++<!doctype html>
 <html>
 	<body>
 		<div id = 'error-container'></div>
@@ -19,6 +14,4 @@ Let's create index.html file and it should be like this. +<!doctype html>
 		<button type = "button" name = "button" onclick = "setUsername()">Enter </button>
 			
 	</body>
-</html>
-
-+
+</html>+
