@@ -11,8 +11,7 @@ Sockets providing a bi-directional communication channel between a client and a 
 .means that the server can push messages to clients. Whenever you write a chat message, server will get it and push it to all other connected clients.
 
 
-Let's create index.html file and it should be like this. 
-+<!doctype html>
+Let's create index.html file and it should be like this. +<!doctype html>
 <html>
 	<body>
 		<div id = 'error-container'></div>
@@ -23,4 +22,3 @@ Let's create index.html file and it should be like this.
 </html>
 
 +
-Thats all
