@@ -12,4 +12,15 @@ Sockets providing a bi-directional communication channel between a client and a 
 
 
 Let's create index.html file and it should be like this. 
+<!doctype html>
+<html>
+	<body>
+		<div id = 'error-container'></div>
+		<input id = 'name' type = 'text' placeholder = 'enter name' value = ''>
+		<button type = "button" name = "button" onclick = "setUsername()">Enter </button>
+			
+	</body>
+</html>
 
+
+Thats all
